@@ -19,10 +19,10 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/images/v-brothers-logo.svg">
 
-  <!-- Fonts: Plus Jakarta Sans (Display), Inter (Body), JetBrains Mono (Specs/Metrics) -->
+  <!-- Editorial Typography Pairing: Plus Jakarta Sans + Cormorant Garamond (Latin & Cyrillic Italic) + Inter + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/styles.css">
 
@@ -53,9 +53,12 @@
   </script>
 </head>
 <body>
-  <!-- Sticky Top Navigation -->
+  <!-- Subtle Hairline Reading Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Architectural Navigation -->
   <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
+    <div class="header-shell">
       <a href="#top" class="brand-lockup" aria-label="V Brothers AI Consulting Home">
         <span class="brand-mark-wrap" aria-hidden="true">
           <svg class="brand-v-svg" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
@@ -83,7 +86,7 @@
           <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
           <button type="button" class="lang-btn" data-lang="uk" aria-pressed="false">UK</button>
         </div>
-        <a href="#audit" class="btn btn-primary btn-sm header-cta" data-i18n="nav.cta">Free 20-Min Audit</a>
+        <a href="#audit" class="btn btn-gold btn-sm header-cta" data-i18n="nav.cta">Free 20-Min Audit</a>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -104,59 +107,91 @@
           <a href="tel:+14839250568" class="contact-pill">+1 (483) 925-0568</a>
           <a href="https://t.me/+380963340093" target="_blank" rel="noopener" class="contact-pill">Telegram</a>
         </div>
-        <a href="#audit" class="btn btn-primary btn-full mobile-link" data-i18n="nav.cta">Free 20-Min Audit</a>
+        <a href="#audit" class="btn btn-gold btn-full mobile-link" data-i18n="nav.cta">Free 20-Min Audit</a>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- SECTION 1: EDITORIAL HERO -->
+    <!-- SECTION 1: CINEMATIC EDITORIAL HERO -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true">
-        <img src="assets/images/hero-rockies.jpg" alt="Twin sunrise peaks of the Canadian Rockies in Alberta" class="hero-img" fetchpriority="high">
+        <img src="assets/images/hero-rockies.jpg" alt="Twin sunrise peaks of the Canadian Rockies in Alberta" class="hero-img" id="heroImg" fetchpriority="high">
         <div class="hero-scrim"></div>
       </div>
 
       <div class="container hero-content">
-        <div class="hero-copy">
-          <div class="eyebrow eyebrow-light">
-            <span class="eyebrow-dot"></span>
-            <span data-i18n="hero.eyebrow">CALGARY, ALBERTA • SERVING CANADA, US, UK, EU & AUSTRALIA</span>
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <div class="eyebrow eyebrow-light">
+              <span class="eyebrow-dot"></span>
+              <span data-i18n="hero.eyebrow">CALGARY, ALBERTA • SERVING CANADA, US, UK, EU &amp; AUSTRALIA</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span data-i18n="hero.titleLead">Your Fractional</span>
+              <em class="serif-accent" data-i18n="hero.titleAccent">AI Department.</em>
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              AI-powered web platforms, deterministic API workflows, and hands-on team training for 10–150 person businesses — without the $250,000+/year in-house engineering payroll.
+            </p>
+
+            <p class="hero-slogan" data-i18n="hero.slogan">AI-POWERED WEB. SMART AUTOMATION. TEAM TRAINING.</p>
+
+            <div class="hero-ctas">
+              <a href="#audit" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">Book Free 20-Min Systems &amp; AI Audit</a>
+              <a href="#webmaster" class="btn btn-ghost-light btn-lg" data-i18n="hero.ctaSecondary">Try Live AI Webmaster Demo</a>
+            </div>
+
+            <div class="hero-direct-line">
+              <span data-i18n="hero.directLabel">Direct to founders:</span>
+              <a href="tel:+14839250568">+1 (483) 925-0568</a>
+              <span class="sep">·</span>
+              <a href="https://t.me/+380963340093" target="_blank" rel="noopener">Telegram</a>
+              <span class="sep">·</span>
+              <span data-i18n="hero.noHype">No hype. Just systems that ship and run.</span>
+            </div>
           </div>
 
-          <h1 class="hero-title" data-i18n="hero.title">Your Fractional AI Department.</h1>
+          <!-- Warm Human Presence Card (Real Founders + Live Calgary Time) -->
+          <aside class="hero-presence-card" aria-label="Calgary studio live status">
+            <div class="presence-top">
+              <div class="presence-avatars">
+                <img src="assets/images/artem-varganych-circle.png" alt="Artem Varganych">
+                <img src="assets/images/maksym-varhanych.png" alt="Maksym Varhanych">
+              </div>
+              <div class="presence-meta">
+                <strong data-i18n="hero.cardNames">Artem &amp; Maksym</strong>
+                <span data-i18n="hero.cardRole">Two brothers · Systems Engineers</span>
+              </div>
+            </div>
 
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            AI-powered web platforms, deterministic API workflows, and hands-on team training for 10–150 person businesses — without the $250,000+/year in-house engineering payroll.
-          </p>
+            <p class="presence-quote" data-i18n="hero.cardNote">
+              &ldquo;You talk directly to the engineers building your system — never an account manager reading a script.&rdquo;
+            </p>
 
-          <p class="hero-slogan" data-i18n="hero.slogan">AI-POWERED WEB. SMART AUTOMATION. TEAM TRAINING.</p>
-
-          <div class="hero-ctas">
-            <a href="#audit" class="btn btn-gold btn-lg" data-i18n="hero.ctaPrimary">Book Free 20-Min Systems &amp; AI Audit</a>
-            <a href="#webmaster" class="btn btn-ghost-light btn-lg" data-i18n="hero.ctaSecondary">Try Live AI Webmaster Demo</a>
-          </div>
-
-          <div class="hero-direct-line">
-            <span data-i18n="hero.directLabel">Direct to founders:</span>
-            <a href="tel:+14839250568">+1 (483) 925-0568</a>
-            <span class="sep">·</span>
-            <a href="https://t.me/+380963340093" target="_blank" rel="noopener">Telegram</a>
-            <span class="sep">·</span>
-            <span data-i18n="hero.noHype">No hype. Just systems that ship and run.</span>
-          </div>
+            <div class="presence-footer">
+              <div class="presence-clock">
+                <span class="live-pulse"></span>
+                <span>Calgary</span>
+                <strong id="calgaryClock">--:--</strong>
+              </div>
+              <span class="presence-coords">51.04°N · 114.07°W</span>
+            </div>
+          </aside>
         </div>
       </div>
 
-      <!-- Proof Strip anchored at bottom of Hero -->
+      <!-- Proof Strip anchored cleanly at bottom of Hero -->
       <div class="proof-strip">
         <div class="container proof-grid">
           <div class="proof-item">
-            <span class="proof-val" data-i18n="proof.yearsVal">15+ Years</span>
+            <span class="proof-val" data-count-target="15" data-count-suffix="+" data-i18n="proof.yearsVal">15+ Years</span>
             <span class="proof-lbl" data-i18n="proof.yearsLbl">Continuous web &amp; systems engineering since 2010</span>
           </div>
           <div class="proof-item">
-            <span class="proof-val" data-i18n="proof.sitesVal">500+ Shipped</span>
+            <span class="proof-val" data-count-target="500" data-count-suffix="+" data-i18n="proof.sitesVal">500+ Shipped</span>
             <span class="proof-lbl" data-i18n="proof.sitesLbl">Commercial business platforms (280+ active online)</span>
           </div>
           <div class="proof-item">
@@ -171,47 +206,75 @@
       </div>
     </section>
 
-    <!-- SECTION 2: THE PROBLEM + INTERACTIVE ROI CALCULATOR -->
-    <section class="section section-offwhite" id="problem">
+    <!-- KINETIC EDITORIAL SECTOR TICKER (Calm, human, pauses on hover) -->
+    <div class="sector-marquee" aria-label="Industries served">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span data-i18n="marquee.s1">Heavy-Duty &amp; Commercial Fleets</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s2">Manufacturing &amp; Machinery</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s3">Construction &amp; Field Trades</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s4">Medical &amp; Dental Clinics</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s5">Wholesale &amp; Warehousing</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s6">QuickBooks · Xero · Fleetio · WhatsApp API</span><span class="m-dot">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span data-i18n="marquee.s1">Heavy-Duty &amp; Commercial Fleets</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s2">Manufacturing &amp; Machinery</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s3">Construction &amp; Field Trades</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s4">Medical &amp; Dental Clinics</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s5">Wholesale &amp; Warehousing</span><span class="m-dot">◆</span>
+          <span data-i18n="marquee.s6">QuickBooks · Xero · Fleetio · WhatsApp API</span><span class="m-dot">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: THE PROBLEM + TACTILE ROI CALCULATOR -->
+    <section class="section section-paper" id="problem">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="problem.tag">THE SILENT MARGIN LEAK</span>
-          <h2 class="section-title" data-i18n="problem.title">Stop Paying the &ldquo;Human Duct Tape&rdquo; Tax.</h2>
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag" data-i18n="problem.tag">THE SILENT MARGIN LEAK</span>
+            <h2 class="section-title">
+              <span data-i18n="problem.titleLead">Stop Paying the</span>
+              <em class="serif-accent serif-navy" data-i18n="problem.titleAccent">&ldquo;Human Duct Tape&rdquo;</em>
+              <span data-i18n="problem.titleTail">Tax.</span>
+            </h2>
+          </div>
           <p class="section-lead" data-i18n="problem.lead">
             Most 10–150 person businesses already spend $2,000–$6,000/month on modern cloud software — yet lose $50,000–$150,000/year paying good people to act as a manual Ctrl+C / Ctrl+V cable between tabs.
           </p>
         </div>
 
         <div class="problem-grid">
-          <!-- Left: 4 diagnostic pain cards + comic preview -->
-          <div class="pain-column">
-            <div class="pain-list">
-              <article class="pain-card">
-                <div class="pain-num">01</div>
+          <!-- Left: Editorial numbered list (no heavy stacked boxes — crisp hairline rows!) -->
+          <div class="pain-column reveal">
+            <div class="pain-ledger">
+              <article class="pain-row">
+                <span class="pain-num">01</span>
                 <div>
                   <h3 data-i18n="problem.p1Title">12–14 Day Billing &amp; Paperwork Lag</h3>
                   <p data-i18n="problem.p1Desc">Field techs and drivers send crumpled receipts and voice notes into WhatsApp chats while office staff re-type everything into QuickBooks on Fridays.</p>
                 </div>
               </article>
 
-              <article class="pain-card">
-                <div class="pain-num">02</div>
+              <article class="pain-row">
+                <span class="pain-num">02</span>
                 <div>
                   <h3 data-i18n="problem.p2Title">Static Websites Held Hostage</h3>
                   <p data-i18n="problem.p2Desc">Need to change a seasonal rate, swap a truck photo, or launch a promo? Waiting 5 days and paying hourly developer retainers for 2-minute edits kills momentum.</p>
                 </div>
               </article>
 
-              <article class="pain-card">
-                <div class="pain-num">03</div>
+              <article class="pain-row">
+                <span class="pain-num">03</span>
                 <div>
                   <h3 data-i18n="problem.p3Title">Field Crews Reject Clunky Apps</h3>
                   <p data-i18n="problem.p3Desc">Mechanics with oil on their hands will never type long forms on a 6-inch screen — so parts go unbilled and preventive maintenance slips until an engine fails.</p>
                 </div>
               </article>
 
-              <article class="pain-card">
-                <div class="pain-num">04</div>
+              <article class="pain-row">
+                <span class="pain-num">04</span>
                 <div>
                   <h3 data-i18n="problem.p4Title">Fragile &ldquo;Vibe-Coded&rdquo; Prototypes &amp; Runaway AI Bills</h3>
                   <p data-i18n="problem.p4Desc">Weekend AI demos leak API keys, hallucinate invoice math, and burn thousands in unrouted OpenAI/Anthropic tokens without hard budget caps.</p>
@@ -229,8 +292,8 @@
             </button>
           </div>
 
-          <!-- Right: Interactive ROI Calculator -->
-          <div class="roi-card" id="roiCalculator">
+          <!-- Right: Tactile Architectural ROI Instrument -->
+          <div class="roi-card topo-surface reveal" id="roiCalculator">
             <div class="roi-head">
               <span class="mono-badge mono-badge-gold" data-i18n="roi.badge">INTERACTIVE DIAGNOSTIC</span>
               <h3 data-i18n="roi.title">Human Duct Tape Tax Calculator</h3>
@@ -270,6 +333,11 @@
                 <span class="roi-metric-sub" id="roiHoursYearOut">1,248 hrs/yr spent acting as human glue</span>
               </div>
 
+              <!-- Live Visual Cost Gauge -->
+              <div class="roi-bar-wrap" aria-hidden="true">
+                <div class="roi-bar-fill" id="roiBarFill" style="width: 38%;"></div>
+              </div>
+
               <div class="roi-sub-grid">
                 <div class="roi-sub-box">
                   <span data-i18n="roi.monthlyLabel">Monthly Burn</span>
@@ -282,36 +350,69 @@
               </div>
             </div>
 
-            <button type="button" class="btn btn-primary btn-full" id="roiUseInAudit" data-i18n="roi.cta">
+            <button type="button" class="btn btn-gold btn-full" id="roiUseInAudit" data-i18n="roi.cta">
               Attach This Estimate to My Free 20-Min Audit →
             </button>
           </div>
         </div>
 
-        <blockquote class="manifesto-banner">
+        <blockquote class="manifesto-editorial reveal">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
           <p data-i18n="problem.quote">
-            &ldquo;Your software should work for your people &mdash; your people should never work as the Ctrl+C / Ctrl+V cable between your software.&rdquo;
+            Your software should work for your people &mdash; your people should never work as the Ctrl+C / Ctrl+V cable between your software.
           </p>
         </blockquote>
       </div>
     </section>
 
-    <!-- SECTION 3: THREE CORE SERVICE PILLARS -->
+    <!-- SECTION 3: ASYMMETRIC MODERN BENTO — THREE CORE SERVICE PILLARS -->
     <section class="section section-white" id="services">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="services.tag">ONE UNIFIED ENGINEERING PARTNER</span>
-          <h2 class="section-title" data-i18n="services.title">Three Core Pillars. Zero Agency Bloat.</h2>
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag" data-i18n="services.tag">ONE UNIFIED ENGINEERING PARTNER</span>
+            <h2 class="section-title">
+              <span data-i18n="services.titleLead">Three Core Pillars.</span>
+              <em class="serif-accent serif-navy" data-i18n="services.titleAccent">Zero Agency Bloat.</em>
+            </h2>
+          </div>
           <p class="section-lead" data-i18n="services.lead">
             We consolidated our Canadian web engineering, API automation practice, and proprietary AI Webmaster Studio under one roof — so your website, back-office pipelines, and team skills work as one coherent system.
           </p>
         </div>
 
-        <div class="pillars-grid">
-          <!-- Pillar 1 -->
-          <article class="pillar-card">
+        <!-- Asymmetric Bento Grid: Wide Signature Pillar on top + 2 Editorial Pillars below -->
+        <div class="bento-pillars">
+          <!-- Featured Wide Pillar: Smart Workflow Automation & API Pipelines -->
+          <article class="bento-card bento-wide topo-surface reveal">
+            <div class="bento-wide-left">
+              <div class="pillar-top">
+                <span class="pillar-index">01 · FLAGSHIP</span>
+                <span class="pillar-kicker" data-i18n="services.p2Kicker">SMART AUTOMATION &amp; FINOPS</span>
+              </div>
+              <h3 data-i18n="services.p2Title">API Pipelines, Custom AI Agents &amp; Code Rescue</h3>
+              <p class="pillar-desc" data-i18n="services.p2Desc">
+                Direct webhook &amp; REST API integration linking field ops, warehouses, CRM, and accounting — without buying a $200,000 18-month ERP.
+              </p>
+              <a href="#cases" class="btn btn-gold btn-sm" data-i18n="services.p2Link">Inspect ROI case studies →</a>
+            </div>
+            <div class="bento-wide-right">
+              <ul class="pillar-list">
+                <li data-i18n="services.p2Li1">QuickBooks, Xero, Fleetio, WhatsApp Cloud API &amp; Twilio pipelines</li>
+                <li data-i18n="services.p2Li2">Voice-to-API &amp; photo-to-invoice intake built for mechanics, drivers &amp; crews</li>
+                <li data-i18n="services.p2Li3">24/7 AI lead intake grounded in your Single Source of Truth price book</li>
+                <li data-i18n="services.p2Li4">Vibe-Coding Rescue &amp; AI FinOps Audit: fix security &amp; cut LLM bills 60–80%</li>
+              </ul>
+              <div class="stack-badges">
+                <span>Python</span><span>REST API</span><span>QuickBooks</span><span>Fleetio</span><span>WhatsApp Cloud</span><span>SQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pillar 2: AI-Powered Web Platforms -->
+          <article class="bento-card bento-light reveal">
             <div class="pillar-top">
-              <span class="pillar-index">01</span>
+              <span class="pillar-index">02</span>
               <span class="pillar-kicker" data-i18n="services.p1Kicker">AI-POWERED WEB</span>
             </div>
             <h3 data-i18n="services.p1Title">Web Platforms &amp; Voice-Managed Websites</h3>
@@ -327,27 +428,8 @@
             <a href="#webmaster" class="pillar-link" data-i18n="services.p1Link">Explore AI Webmaster Studio →</a>
           </article>
 
-          <!-- Pillar 2 (Featured) -->
-          <article class="pillar-card pillar-card-featured">
-            <div class="pillar-top">
-              <span class="pillar-index">02</span>
-              <span class="pillar-kicker" data-i18n="services.p2Kicker">SMART AUTOMATION &amp; FINOPS</span>
-            </div>
-            <h3 data-i18n="services.p2Title">API Pipelines, Custom AI Agents &amp; Code Rescue</h3>
-            <p class="pillar-desc" data-i18n="services.p2Desc">
-              Direct webhook &amp; REST API integration linking field ops, warehouses, CRM, and accounting — without buying a $200,000 18-month ERP.
-            </p>
-            <ul class="pillar-list">
-              <li data-i18n="services.p2Li1">QuickBooks, Xero, Fleetio, WhatsApp Cloud API &amp; Twilio pipelines</li>
-              <li data-i18n="services.p2Li2">Voice-to-API &amp; photo-to-invoice intake built for mechanics, drivers &amp; crews</li>
-              <li data-i18n="services.p2Li3">24/7 AI lead intake grounded in your Single Source of Truth price book</li>
-              <li data-i18n="services.p2Li4">Vibe-Coding Rescue &amp; AI FinOps Audit: fix security &amp; cut LLM bills 60–80%</li>
-            </ul>
-            <a href="#cases" class="pillar-link" data-i18n="services.p2Link">Inspect ROI case studies →</a>
-          </article>
-
-          <!-- Pillar 3 -->
-          <article class="pillar-card">
+          <!-- Pillar 3: Hands-On Team Training -->
+          <article class="bento-card bento-warm reveal">
             <div class="pillar-top">
               <span class="pillar-index">03</span>
               <span class="pillar-kicker" data-i18n="services.p3Kicker">TEAM TRAINING</span>
@@ -369,14 +451,17 @@
     </section>
 
     <!-- SECTION 4: INTERACTIVE PRODUCT SPOTLIGHT — AI WEBMASTER STUDIO -->
-    <section class="section section-navy" id="webmaster">
+    <section class="section section-navy topo-surface" id="webmaster">
       <div class="container">
-        <div class="webmaster-header">
+        <div class="webmaster-header reveal">
           <div>
             <span class="section-tag section-tag-gold" data-i18n="webmaster.tag">OWNED CLIENT PRODUCT • ENTER.AISAASCOMPASS.COM</span>
-            <h2 class="section-title section-title-light" data-i18n="webmaster.title">Update Your Live Website by Voice in 45 Seconds.</h2>
+            <h2 class="section-title section-title-light">
+              <span data-i18n="webmaster.titleLead">Update Your Live Website by Voice in</span>
+              <em class="serif-accent" data-i18n="webmaster.titleAccent">45 Seconds.</em>
+            </h2>
             <p class="section-lead section-lead-light" data-i18n="webmaster.lead">
-              Every web platform we build includes your private <strong>AI Webmaster Studio</strong> mobile portal. Speak a change from your truck, office, or job site — preview, publish automatically, or undo in one tap at zero cost.
+              Every web platform we build includes your private AI Webmaster Studio mobile portal. Speak a change from your truck, office, or job site — preview, publish automatically, or undo in one tap at zero cost.
             </p>
           </div>
           <div class="webmaster-top-actions">
@@ -386,8 +471,7 @@
         </div>
 
         <!-- Interactive Voice-to-Website Simulator -->
-        <div class="sim-stage">
-          <!-- Left: Mobile Portal Mockup -->
+        <div class="sim-stage reveal">
           <div class="sim-phone">
             <div class="sim-phone-bar">
               <div class="sim-brand-mini">
@@ -409,20 +493,25 @@
 
               <div class="sim-scenarios" id="simScenarios">
                 <button type="button" class="sim-scenario-btn" data-scenario="pricing">
-                  <span class="mic-pill">🎙</span>
+                  <span class="mic-pill" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </span>
                   <span data-i18n="webmaster.sc1">&ldquo;Update our Fleet PM rate to $389 and highlight Same-Day Calgary Dispatch.&rdquo;</span>
                 </button>
                 <button type="button" class="sim-scenario-btn" data-scenario="promo">
-                  <span class="mic-pill">🎙</span>
+                  <span class="mic-pill" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </span>
                   <span data-i18n="webmaster.sc2">&ldquo;Add a Winter Tire &amp; Brake Inspection banner for Commercial Trucks.&rdquo;</span>
                 </button>
                 <button type="button" class="sim-scenario-btn" data-scenario="hours">
-                  <span class="mic-pill">🎙</span>
+                  <span class="mic-pill" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </span>
                   <span data-i18n="webmaster.sc3">&ldquo;Extend Saturday shop hours to 4:00 PM and add our 24/7 emergency line.&rdquo;</span>
                 </button>
               </div>
 
-              <!-- Live Status Log inside phone -->
               <div class="sim-status-box" id="simStatusBox">
                 <div class="sim-wave" id="simWave" hidden>
                   <span></span><span></span><span></span><span></span><span></span>
@@ -441,7 +530,6 @@
             </div>
           </div>
 
-          <!-- Right: Live Simulated Client Website Preview -->
           <div class="sim-browser">
             <div class="sim-browser-chrome">
               <div class="chrome-dots"><span></span><span></span><span></span></div>
@@ -487,7 +575,7 @@
         </div>
 
         <!-- Transparent Pricing / Quota Strip -->
-        <div class="webmaster-rules">
+        <div class="webmaster-rules reveal">
           <div class="rule-pill">
             <span class="rule-num">0</span>
             <div>
@@ -514,28 +602,35 @@
     </section>
 
     <!-- SECTION 5: PROVEN FIELD CASE STUDIES -->
-    <section class="section section-offwhite" id="cases">
+    <section class="section section-paper" id="cases">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="cases.tag">PROVEN FIELD ROI • REAL OPERATIONS</span>
-          <h2 class="section-title" data-i18n="cases.title">Built From the Shop Floor Up — Not From Slide Decks.</h2>
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag" data-i18n="cases.tag">PROVEN FIELD ROI • REAL OPERATIONS</span>
+            <h2 class="section-title">
+              <span data-i18n="cases.titleLead">Built From the Shop Floor Up —</span>
+              <em class="serif-accent serif-navy" data-i18n="cases.titleAccent">Not From Slide Decks.</em>
+            </h2>
+          </div>
           <p class="section-lead" data-i18n="cases.lead">
             Concrete architectures engineered for heavy-duty shops, commercial fleets, field crews, and growing service businesses.
           </p>
         </div>
 
-        <div class="case-tabs" role="tablist" aria-label="Case study selector">
+        <div class="case-tabs reveal" role="tablist" aria-label="Case study selector">
           <button type="button" class="case-tab active" role="tab" aria-selected="true" data-case="fleetio" data-i18n="cases.tab1">01 · Heavy-Duty Voice-to-API</button>
           <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="fleet50" data-i18n="cases.tab2">02 · 50-Truck Fleet Profit Leaks</button>
           <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="whatsapp" data-i18n="cases.tab3">03 · WhatsApp Cloud API Intake</button>
           <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="studio" data-i18n="cases.tab4">04 · AI Webmaster Studio</button>
         </div>
 
-        <div class="case-stage" id="caseStage">
-          <!-- Case 1: Heavy-Duty Voice-to-API -->
+        <div class="case-stage reveal" id="caseStage">
+          <!-- Case 1 -->
           <article class="case-panel active" data-case-panel="fleetio">
             <div class="case-visual">
-              <img src="assets/images/case-fleetio-voice.jpg" alt="Artem Varganych demonstrating voice-to-API workflow under a commercial truck hood" loading="lazy">
+              <div class="photo-frame">
+                <img src="assets/images/case-fleetio-voice.jpg" alt="Artem Varganych demonstrating voice-to-API workflow under a commercial truck hood" loading="lazy">
+              </div>
               <span class="photo-caption" data-i18n="cases.c1Caption">Real Alberta heavy-duty shop floor — dictating work order details directly by the engine bay.</span>
             </div>
             <div class="case-body">
@@ -554,14 +649,14 @@
                 <h4 data-i18n="cases.lblSolution">The V Brothers Architecture</h4>
                 <p data-i18n="cases.c1Solution">15 seconds of natural speech right at the hood → compressor-noise filtering → automatic lookup of unit mileage &amp; engine hours by truck ID → structured labour and parts posted cleanly into Fleetio REST API in 2 seconds. Zero resistance from technicians.</p>
               </div>
-              <a href="#audit" class="btn btn-primary" data-case-prefill="fleetio" data-i18n="cases.ctaSimilar">Audit a Similar Field Workflow →</a>
+              <a href="#audit" class="btn btn-primary" data-case-prefill="fleetio" data-i18n="cases.ctaSimilar">Audit a Similar Workflow →</a>
             </div>
           </article>
 
-          <!-- Case 2: 50-Truck Fleet -->
+          <!-- Case 2 -->
           <article class="case-panel" data-case-panel="fleet50" hidden>
             <div class="case-visual case-schematic">
-              <div class="schematic-card">
+              <div class="schematic-card topo-surface">
                 <span class="mono-badge mono-badge-gold">3-PIPELINE FLEET ARCHITECTURE</span>
                 <div class="pipe-row">
                   <span class="pipe-node">GPS + Engine DTC</span>
@@ -599,14 +694,14 @@
                 <h4 data-i18n="cases.lblSolution">The V Brothers Architecture</h4>
                 <p data-i18n="cases.c2Solution">Three lightweight deterministic API pipelines: automated service orders triggered by odometer &amp; engine fault codes (DTC), instant QuickBooks/Xero draft invoices the moment a work order closes, and real-time mobile stock tracking — zero $200K ERP overhaul required.</p>
               </div>
-              <a href="#audit" class="btn btn-primary" data-case-prefill="fleet50" data-i18n="cases.ctaSimilar">Audit a Similar Fleet Workflow →</a>
+              <a href="#audit" class="btn btn-primary" data-case-prefill="fleet50" data-i18n="cases.ctaSimilar">Audit a Similar Workflow →</a>
             </div>
           </article>
 
-          <!-- Case 3: WhatsApp Cloud API -->
+          <!-- Case 3 -->
           <article class="case-panel" data-case-panel="whatsapp" hidden>
             <div class="case-visual case-schematic">
-              <div class="schematic-card">
+              <div class="schematic-card topo-surface">
                 <span class="mono-badge mono-badge-gold">EXCEPTION-ONLY OVERSIGHT</span>
                 <div class="pipe-row">
                   <span class="pipe-node">Driver Photo / Voice in WhatsApp</span>
@@ -641,14 +736,14 @@
                 <h4 data-i18n="cases.lblSolution">The V Brothers Architecture</h4>
                 <p data-i18n="cases.c3Solution">Crews keep using WhatsApp as usual. Under the hood, official WhatsApp Cloud API webhooks extract line items &amp; totals via multimodal AI, verify math deterministically against Purchase Orders, and flag only the ~5% of discrepancies for manager sign-off.</p>
               </div>
-              <a href="#audit" class="btn btn-primary" data-case-prefill="whatsapp" data-i18n="cases.ctaSimilar">Audit Your Field Intake →</a>
+              <a href="#audit" class="btn btn-primary" data-case-prefill="whatsapp" data-i18n="cases.ctaSimilar">Audit a Similar Workflow →</a>
             </div>
           </article>
 
-          <!-- Case 4: AI Webmaster Studio -->
+          <!-- Case 4 -->
           <article class="case-panel" data-case-panel="studio" hidden>
             <div class="case-visual case-schematic">
-              <div class="schematic-card">
+              <div class="schematic-card topo-surface">
                 <span class="mono-badge mono-badge-gold">PRODUCTION SAAS PRODUCT</span>
                 <div class="pipe-row">
                   <span class="pipe-node">Voice / Photo Prompt</span>
@@ -696,15 +791,20 @@
     <!-- SECTION 6: ENGINEERING PHILOSOPHY & COMPARISON -->
     <section class="section section-white" id="architecture">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="arch.tag">THE V BROTHERS ARCHITECTURAL CODE</span>
-          <h2 class="section-title" data-i18n="arch.title">Code for Math. AI for Chaos. Humans for Decisions.</h2>
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag" data-i18n="arch.tag">THE V BROTHERS ARCHITECTURAL CODE</span>
+            <h2 class="section-title">
+              <span data-i18n="arch.titleLead">Code for Math. AI for Chaos.</span>
+              <em class="serif-accent serif-navy" data-i18n="arch.titleAccent">Humans for Decisions.</em>
+            </h2>
+          </div>
           <p class="section-lead" data-i18n="arch.lead">
             AI is a world-class translator of messy human input — and a terrible accountant. Our strict 3-layer separation guarantees reliability, predictable token costs, and executive control.
           </p>
         </div>
 
-        <div class="arch-grid">
+        <div class="arch-grid reveal">
           <div class="arch-layers">
             <div class="arch-layer">
               <div class="layer-tag">LAYER 01 · DETERMINISTIC</div>
@@ -730,7 +830,7 @@
         </div>
 
         <!-- Comparison Table -->
-        <div class="compare-wrap">
+        <div class="compare-wrap reveal">
           <h3 class="compare-heading" data-i18n="arch.compareTitle">Why a Fractional AI Department Beats Both Extremes</h3>
           <div class="table-scroll">
             <table class="compare-table">
@@ -774,19 +874,43 @@
       </div>
     </section>
 
-    <!-- SECTION 7: FOUNDERS & THE 48-HOUR RESCUE PRINCIPLE -->
-    <section class="section section-offwhite" id="founders">
+    <!-- SECTION 7: FOUNDERS, 16-YEAR TIMELINE & THE 48-HOUR RESCUE PRINCIPLE -->
+    <section class="section section-paper" id="founders">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="founders.tag">BROTHERS IN ENGINEERING SINCE 2010</span>
-          <h2 class="section-title" data-i18n="founders.title">Two Brothers. 15+ Years of Production Systems. Built in Calgary.</h2>
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-tag" data-i18n="founders.tag">BROTHERS IN ENGINEERING SINCE 2010</span>
+            <h2 class="section-title">
+              <span data-i18n="founders.titleLead">Two Brothers. 15+ Years of Systems.</span>
+              <em class="serif-accent serif-navy" data-i18n="founders.titleAccent">Built in Calgary.</em>
+            </h2>
+          </div>
           <p class="section-lead" data-i18n="founders.lead">
             V Brothers AI Consulting was founded by brothers Artem Varganych and Maksym Varhanych — both trained in Computer Systems engineering, building and maintaining mission-critical business websites and software since July 2010.
           </p>
         </div>
 
+        <!-- Horizontal Human Timeline (2010 -> 2022 -> Today) -->
+        <div class="timeline-strip reveal">
+          <div class="tl-step">
+            <span class="tl-year">2010</span>
+            <strong data-i18n="founders.tl1Title">Founded Together</strong>
+            <p data-i18n="founders.tl1Desc">Computer Systems engineers launch commercial web &amp; stewardship practice — shipping 500+ business systems.</p>
+          </div>
+          <div class="tl-step">
+            <span class="tl-year">2022</span>
+            <strong data-i18n="founders.tl2Title">The 48-Hour Cloud Rescue</strong>
+            <p data-i18n="founders.tl2Desc">Emergency migration of hundreds of client production servers 48 hours before a physical DC strike — 0 bytes lost.</p>
+          </div>
+          <div class="tl-step">
+            <span class="tl-year">2026</span>
+            <strong data-i18n="founders.tl3Title">V Brothers in Calgary, AB</strong>
+            <p data-i18n="founders.tl3Desc">Combining 15+ years of web craft, Alberta shop-floor fluency, and practical AI into Your Fractional AI Department.</p>
+          </div>
+        </div>
+
         <!-- Founders Dual Cards (with real Maksym photo from bifo.com.ua + Artem real photo) -->
-        <div class="founders-cards">
+        <div class="founders-cards reveal">
           <article class="founder-card">
             <div class="founder-avatar-wrap">
               <img src="assets/images/artem-varganych-circle.png" alt="Artem Varganych — Co-Founder &amp; Senior Systems Architect" loading="lazy">
@@ -808,7 +932,7 @@
 
           <article class="founder-card">
             <div class="founder-avatar-wrap">
-              <img src="assets/images/maksym-varhanych.png" alt="Maksym Varhanych — Co-Founder &amp; Delivery Architecture Lead" loading="lazy">
+              <img src="assets/images/maksym-varhanych.png" alt="Maksym Varhanych — Co-Founder &amp; Web Infrastructure Lead" loading="lazy">
             </div>
             <div class="founder-info">
               <span class="mono-badge" data-i18n="founders.maksymLoc">ENGINEERING HERITAGE SINCE 2010</span>
@@ -825,7 +949,7 @@
         </div>
 
         <!-- Editorial Highlight: 48 Hours Before the Strike -->
-        <div class="story-callout">
+        <div class="story-callout topo-surface reveal">
           <div class="story-badge-col">
             <span class="story-big-num">48h</span>
             <span class="story-big-lbl" data-i18n="founders.storyLbl">ZERO BYTES LOST</span>
@@ -834,45 +958,29 @@
             <span class="section-tag section-tag-gold" data-i18n="founders.storyTag">THE ENGINEERING RESILIENCE PRINCIPLE</span>
             <h3 data-i18n="founders.storyTitle">Why Resilience Is Non-Negotiable: 48 Hours Before a Missile Hit the Data Center.</h3>
             <p data-i18n="founders.storyBody">
-              At the outbreak of the full-scale war in Ukraine, hundreds of our commercial clients&rsquo; websites and databases sat on physical servers inside Ukrainian data centers. Refusing to wait and hope, we made a preemptive engineering call and executed an emergency migration of every client system to distributed cloud clusters. <strong>Exactly 48 hours later, a missile struck that physical data center.</strong> Our clients lost zero bytes of data and zero minutes of uptime. That same discipline — backups, failover, and protecting living businesses — is built into every V Brothers system in Canada today.
+              At the outbreak of the full-scale war in Ukraine, hundreds of our commercial clients&rsquo; websites and databases sat on physical servers inside Ukrainian data centers. Refusing to wait and hope, we made a preemptive engineering call and executed an emergency migration of every client system to distributed cloud clusters. Exactly 48 hours later, a missile struck that physical data center. Our clients lost zero bytes of data and zero minutes of uptime. That same discipline — backups, failover, and protecting living businesses — is built into every V Brothers system in Canada today.
             </p>
           </div>
         </div>
 
-        <!-- Real Editorial Photo Gallery (0% Stock!) -->
-        <div class="editorial-gallery">
-          <figure class="gal-item">
-            <img src="assets/images/artem-milan.jpg" alt="Artem Varganych at Microsoft House in Milan" loading="lazy">
-            <figcaption data-i18n="founders.gal1">Microsoft House, Milan — bringing enterprise architecture standards to SMBs</figcaption>
-          </figure>
-          <figure class="gal-item">
+        <!-- Asymmetric Editorial Photo Collage (Kinfolk / Monocle living feel, 0% stock!) -->
+        <div class="editorial-mosaic reveal">
+          <figure class="mosaic-item mosaic-tall">
             <img src="assets/images/case-fleetio-voice.jpg" alt="Hands-on work on commercial heavy-duty truck bay in Alberta" loading="lazy">
             <figcaption data-i18n="founders.gal2">Alberta heavy-duty shop floor — real operational fluency, not ivory-tower theory</figcaption>
           </figure>
-          <figure class="gal-item">
+          <figure class="mosaic-item">
+            <img src="assets/images/artem-milan.jpg" alt="Artem Varganych at Microsoft House in Milan" loading="lazy">
+            <figcaption data-i18n="founders.gal1">Microsoft House, Milan — bringing enterprise architecture standards to SMBs</figcaption>
+          </figure>
+          <figure class="mosaic-item">
             <img src="assets/images/calgary-brunch.jpg" alt="Calgary entrepreneurs business roundtable" loading="lazy">
             <figcaption data-i18n="founders.gal3">Calgary business roundtable — working directly with Alberta founders &amp; operators</figcaption>
           </figure>
-          <figure class="gal-item">
+          <figure class="mosaic-item mosaic-wide">
             <img src="assets/images/artem-rockies.jpg" alt="Sunrise over the Alberta Rockies" loading="lazy">
             <figcaption data-i18n="founders.gal4">Canadian Rockies at sunrise — grounded in Calgary, built for the long haul</figcaption>
           </figure>
-        </div>
-
-        <!-- Historical Heritage Sectors Bar -->
-        <div class="heritage-bar">
-          <div class="heritage-left">
-            <strong data-i18n="founders.heritageTitle">10+ Years · 500+ Shipped Commercial Platforms (280+ Active Online)</strong>
-            <span data-i18n="founders.heritageSub">Battle-tested across physical and B2B industries — never weekend templates:</span>
-          </div>
-          <div class="heritage-chips">
-            <span data-i18n="founders.sec1">Manufacturing &amp; Machinery</span>
-            <span data-i18n="founders.sec2">Fleets &amp; Heavy-Duty Auto</span>
-            <span data-i18n="founders.sec3">Construction &amp; Metalwork</span>
-            <span data-i18n="founders.sec4">Medical &amp; Dental Clinics</span>
-            <span data-i18n="founders.sec5">Wholesale &amp; Logistics</span>
-            <span data-i18n="founders.sec6">Legal &amp; Energy Services</span>
-          </div>
         </div>
       </div>
     </section>
@@ -880,10 +988,13 @@
     <!-- SECTION 8: HANDS-ON TEAM AI TRAINING & WORKSHOPS -->
     <section class="section section-white" id="training">
       <div class="container">
-        <div class="training-grid">
+        <div class="training-grid reveal">
           <div class="training-copy">
             <span class="section-tag" data-i18n="training.tag">CALGARY ON-SITE &amp; LIVE REMOTE WORKSHOPS</span>
-            <h2 class="section-title" data-i18n="training.title">Practical Team AI Training That Ships Real Results on Day One.</h2>
+            <h2 class="section-title">
+              <span data-i18n="training.titleLead">Practical Team AI Training That Ships</span>
+              <em class="serif-accent serif-navy" data-i18n="training.titleAccent">Day-One Results.</em>
+            </h2>
             <p class="section-lead" data-i18n="training.lead">
               No abstract &ldquo;What is ChatGPT?&rdquo; lectures. We sit at the whiteboard with your real spreadsheets, quotes, SOPs, and customer inbox — and give your team safe, repeatable workflows they use the very next morning.
             </p>
@@ -931,12 +1042,15 @@
     </section>
 
     <!-- SECTION 9: ENGINEERING INSIGHTS / FIELD NOTES -->
-    <section class="section section-offwhite" id="insights">
+    <section class="section section-paper" id="insights">
       <div class="container">
-        <div class="insights-head">
+        <div class="insights-head reveal">
           <div>
             <span class="section-tag" data-i18n="insights.tag">ANTI-HYPE FIELD NOTES</span>
-            <h2 class="section-title" data-i18n="insights.title">Engineering Insights for North American Operators.</h2>
+            <h2 class="section-title">
+              <span data-i18n="insights.titleLead">Engineering Insights for</span>
+              <em class="serif-accent serif-navy" data-i18n="insights.titleAccent">Real Operators.</em>
+            </h2>
           </div>
           <div class="insights-social">
             <a href="https://www.linkedin.com/in/artem-varganich" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="insights.liBtn">40+ Posts on LinkedIn ↗</a>
@@ -944,7 +1058,7 @@
           </div>
         </div>
 
-        <div class="insights-grid">
+        <div class="insights-grid reveal">
           <button type="button" class="insight-card" data-insight="duct-tape">
             <div class="insight-img-wrap">
               <img src="assets/images/insight-duct-tape.jpg" alt="The Human Duct Tape Tax in Growing Businesses" loading="lazy">
@@ -997,13 +1111,16 @@
     </section>
 
     <!-- SECTION 10: CONVERSION FUNNEL — FREE 20-MINUTE SYSTEMS & AI AUDIT -->
-    <section class="section section-navy audit-section" id="audit">
+    <section class="section section-navy topo-surface audit-section" id="audit">
       <div class="container">
-        <div class="audit-grid">
+        <div class="audit-grid reveal">
           <!-- Left: Promise & Direct Channels -->
           <div class="audit-copy">
             <span class="section-tag section-tag-gold" data-i18n="audit.tag">CALGARY • CANADA • US • EUROPE</span>
-            <h2 class="section-title section-title-light" data-i18n="audit.title">Book Your Free 20-Minute Systems &amp; AI Audit.</h2>
+            <h2 class="section-title section-title-light">
+              <span data-i18n="audit.titleLead">Book Your Free 20-Minute</span>
+              <em class="serif-accent" data-i18n="audit.titleAccent">Systems &amp; AI Audit.</em>
+            </h2>
             <p class="section-lead section-lead-light" data-i18n="audit.lead">
               No 40-slide pitch deck and zero high-pressure sales. You speak directly with a senior systems architect and walk away with three concrete answers — whether we work together or not:
             </p>
@@ -1187,7 +1304,7 @@
 
     <!-- FAQ SECTION -->
     <section class="section section-white" id="faq">
-      <div class="container container-narrow">
+      <div class="container container-narrow reveal">
         <div class="section-header section-header-center">
           <span class="section-tag" data-i18n="faq.tag">STRAIGHT ANSWERS</span>
           <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>

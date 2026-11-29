@@ -172,6 +172,21 @@
       .replace("{hours}", r.annualHours.toLocaleString("en-US"));
     document.getElementById("roiPaybackOut").textContent = tr("roi.weeksTpl")
       .replace("{weeks}", String(r.paybackWeeks));
+
+    // Update tactile gauge bar (scales cleanly up to $250k in-house benchmark)
+    const barFill = document.getElementById("roiBarFill");
+    if (barFill) {
+      const pct = Math.max(8, Math.min(100, Math.round((r.annualCost / 250000) * 100)));
+      barFill.style.width = `${pct}%`;
+    }
+
+    // Update custom slider track fill gradient
+    ["roiStaff", "roiHours", "roiRate"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const pct = ((Number(el.value) - Number(el.min)) / (Number(el.max) - Number(el.min))) * 100;
+      el.style.background = `linear-gradient(90deg, #E2B880 ${pct}%, rgba(246, 244, 238, 0.18) ${pct}%)`;
+    });
   }
 
   function initRoiCalculator() {
@@ -540,6 +555,71 @@
     });
   }
 
+  /* ---------- Live Calgary Clock, Parallax, Progress & Reveal ---------- */
+  function initEditorialMotion() {
+    // 1. Live Calgary Mountain Time clock
+    const clockEl = document.getElementById("calgaryClock");
+    if (clockEl) {
+      const updateClock = () => {
+        try {
+          const fmt = new Intl.DateTimeFormat("en-CA", {
+            timeZone: "America/Edmonton",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: true
+          });
+          clockEl.textContent = fmt.format(new Date());
+        } catch (_) {
+          clockEl.textContent = "MST";
+        }
+      };
+      updateClock();
+      setInterval(updateClock, 15000);
+    }
+
+    // 2. Scroll progress bar & subtle Hero Rockies parallax
+    const progressEl = document.getElementById("scrollProgress");
+    const heroImg = document.getElementById("heroImg");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const onScrollFrame = () => {
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressEl && docH > 0) {
+        const pct = Math.min(100, Math.max(0, (window.scrollY / docH) * 100));
+        progressEl.style.width = `${pct.toFixed(2)}%`;
+      }
+      if (heroImg && !reduceMotion && window.scrollY < window.innerHeight * 1.2) {
+        heroImg.style.transform = `translate3d(0, ${(window.scrollY * 0.12).toFixed(1)}px, 0) scale(1.03)`;
+      }
+    };
+    window.addEventListener("scroll", onScrollFrame, { passive: true });
+    onScrollFrame();
+
+    // 3. Calm scroll-triggered editorial reveal
+    const revealEls = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window && !reduceMotion) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+
+      revealEls.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.95) {
+          el.classList.add("is-visible");
+        } else {
+          io.observe(el);
+        }
+      });
+    } else {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+    }
+  }
+
   /* ---------- Bootstrap ---------- */
   document.addEventListener("DOMContentLoaded", () => {
     const yearEl = document.getElementById("footerYear");
@@ -550,6 +630,7 @@
     });
 
     initHeader();
+    initEditorialMotion();
     initRoiCalculator();
     initSimulator();
     initCaseTabs();

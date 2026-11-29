@@ -22,12 +22,25 @@ window.VB_TRANSLATIONS = {
     hero: {
       eyebrow: "CALGARY, ALBERTA • SERVING CANADA, US, UK, EU & AUSTRALIA",
       title: "Your Fractional AI Department.",
+      titleLead: "Your Fractional",
+      titleAccent: "AI Department.",
       subtitle: "AI-powered web platforms, deterministic API workflows, and hands-on team training for 10–150 person businesses — without the $250,000+/year in-house engineering payroll.",
       slogan: "AI-POWERED WEB. SMART AUTOMATION. TEAM TRAINING.",
       ctaPrimary: "Book Free 20-Min Systems & AI Audit",
       ctaSecondary: "Try Live AI Webmaster Demo",
       directLabel: "Direct to founders:",
-      noHype: "No hype. Just systems that ship and run."
+      noHype: "No hype. Just systems that ship and run.",
+      cardNames: "Artem & Maksym",
+      cardRole: "Two brothers · Systems Engineers",
+      cardNote: "“You talk directly to the engineers building your system — never an account manager reading a script.”"
+    },
+    marquee: {
+      s1: "Heavy-Duty & Commercial Fleets",
+      s2: "Manufacturing & Machinery",
+      s3: "Construction & Field Trades",
+      s4: "Medical & Dental Clinics",
+      s5: "Wholesale & Warehousing",
+      s6: "QuickBooks · Xero · Fleetio · WhatsApp API"
     },
     proof: {
       yearsVal: "15+ Years",
@@ -42,6 +55,9 @@ window.VB_TRANSLATIONS = {
     problem: {
       tag: "THE SILENT MARGIN LEAK",
       title: "Stop Paying the “Human Duct Tape” Tax.",
+      titleLead: "Stop Paying the",
+      titleAccent: "“Human Duct Tape”",
+      titleTail: "Tax.",
       lead: "Most 10–150 person businesses already spend $2,000–$6,000/month on modern cloud software — yet lose $50,000–$150,000/year paying good people to act as a manual Ctrl+C / Ctrl+V cable between tabs.",
       p1Title: "12–14 Day Billing & Paperwork Lag",
       p1Desc: "Field techs and drivers send crumpled receipts and voice notes into WhatsApp chats while office staff re-type everything into QuickBooks on Fridays.",
@@ -76,6 +92,8 @@ window.VB_TRANSLATIONS = {
     services: {
       tag: "ONE UNIFIED ENGINEERING PARTNER",
       title: "Three Core Pillars. Zero Agency Bloat.",
+      titleLead: "Three Core Pillars.",
+      titleAccent: "Zero Agency Bloat.",
       lead: "We consolidated our Canadian web engineering, API automation practice, and proprietary AI Webmaster Studio under one roof — so your website, back-office pipelines, and team skills work as one coherent system.",
       p1Kicker: "AI-POWERED WEB",
       p1Title: "Web Platforms & Voice-Managed Websites",
@@ -105,6 +123,8 @@ window.VB_TRANSLATIONS = {
     webmaster: {
       tag: "OWNED CLIENT PRODUCT • ENTER.AISAASCOMPASS.COM",
       title: "Update Your Live Website by Voice in 45 Seconds.",
+      titleLead: "Update Your Live Website by Voice in",
+      titleAccent: "45 Seconds.",
       lead: "Every web platform we build includes your private AI Webmaster Studio mobile portal. Speak a change from your truck, office, or job site — preview, publish automatically, or undo in one tap at zero cost.",
       portalBtn: "Open Client Portal ↗",
       videoBtn: "Watch Real Walkthrough (2:49)",
@@ -160,6 +180,8 @@ window.VB_TRANSLATIONS = {
     cases: {
       tag: "PROVEN FIELD ROI • REAL OPERATIONS",
       title: "Built From the Shop Floor Up — Not From Slide Decks.",
+      titleLead: "Built From the Shop Floor Up —",
+      titleAccent: "Not From Slide Decks.",
       lead: "Concrete architectures engineered for heavy-duty shops, commercial fleets, field crews, and growing service businesses.",
       tab1: "01 · Heavy-Duty Voice-to-API",
       tab2: "02 · 50-Truck Fleet Profit Leaks",
@@ -202,6 +224,8 @@ window.VB_TRANSLATIONS = {
     arch: {
       tag: "THE V BROTHERS ARCHITECTURAL CODE",
       title: "Code for Math. AI for Chaos. Humans for Decisions.",
+      titleLead: "Code for Math. AI for Chaos.",
+      titleAccent: "Humans for Decisions.",
       lead: "AI is a world-class translator of messy human input — and a terrible accountant. Our strict 3-layer separation guarantees reliability, predictable token costs, and executive control.",
       l1Title: "Strict Code (Python, SQL, Typed APIs)",
       l1Desc: "Handles your money, tax math, invoice totals, permissions (RBAC), database transactions, and hard budget caps. Never guessed by a language model.",
@@ -234,6 +258,14 @@ window.VB_TRANSLATIONS = {
     founders: {
       tag: "BROTHERS IN ENGINEERING SINCE 2010",
       title: "Two Brothers. 15+ Years of Production Systems. Built in Calgary.",
+      titleLead: "Two Brothers. 15+ Years of Systems.",
+      titleAccent: "Built in Calgary.",
+      tl1Title: "Founded Together",
+      tl1Desc: "Computer Systems engineers launch commercial web & stewardship practice — shipping 500+ business systems.",
+      tl2Title: "The 48-Hour Cloud Rescue",
+      tl2Desc: "Emergency migration of hundreds of client production servers 48 hours before a physical DC strike — 0 bytes lost.",
+      tl3Title: "V Brothers in Calgary, AB",
+      tl3Desc: "Combining 15+ years of web craft, Alberta shop-floor fluency, and practical AI into Your Fractional AI Department.",
       lead: "V Brothers AI Consulting was founded by brothers Artem Varganych and Maksym Varhanych — both trained in Computer Systems engineering, building and maintaining mission-critical business websites and software since July 2010.",
       artemRole: "Co-Founder & Senior Systems Architect",
       artemBio: "Based in Calgary for 3+ years after rebuilding from scratch in North America. Combines hands-on experience inside Alberta heavy-duty commercial shops with enterprise cloud architecture, FinOps, and live business AI workshops. Author of 40+ LinkedIn systems-engineering breakdowns.",
@@ -261,6 +293,8 @@ window.VB_TRANSLATIONS = {
     training: {
       tag: "CALGARY ON-SITE & LIVE REMOTE WORKSHOPS",
       title: "Practical Team AI Training That Ships Real Results on Day One.",
+      titleLead: "Practical Team AI Training That Ships",
+      titleAccent: "Day-One Results.",
       lead: "No abstract “What is ChatGPT?” lectures. We sit at the whiteboard with your real spreadsheets, quotes, SOPs, and customer inbox — and give your team safe, repeatable workflows they use the very next morning.",
       f1Title: "Executive AI Guardrails & ROI Strategy",
       f1Desc: "For owners & leadership: data security policy, high-ROI automation roadmap, and vendor/FinOps checklist.",
@@ -275,6 +309,8 @@ window.VB_TRANSLATIONS = {
     insights: {
       tag: "ANTI-HYPE FIELD NOTES",
       title: "Engineering Insights for North American Operators.",
+      titleLead: "Engineering Insights for",
+      titleAccent: "Real Operators.",
       liBtn: "40+ Posts on LinkedIn ↗",
       ytBtn: "YouTube Channel ↗",
       readBtn: "Read engineering note →",
@@ -350,6 +386,8 @@ window.VB_TRANSLATIONS = {
     audit: {
       tag: "CALGARY • CANADA • US • EUROPE",
       title: "Book Your Free 20-Minute Systems & AI Audit.",
+      titleLead: "Book Your Free 20-Minute",
+      titleAccent: "Systems & AI Audit.",
       lead: "No 40-slide pitch deck and zero high-pressure sales. You speak directly with a senior systems architect and walk away with three concrete answers — whether we work together or not:",
       d1: "Your #1 highest-cost manual bottleneck (“Human Duct Tape” leak)",
       d2: "An honest verdict: deterministic API fix vs. AI vs. leave it simple",
@@ -433,12 +471,25 @@ window.VB_TRANSLATIONS = {
     hero: {
       eyebrow: "КАЛГАРИ, АЛЬБЕРТА • КАНАДА, США, ЕВРОПА И АВСТРАЛИЯ",
       title: "Ваш внештатный AI\u2011отдел.",
+      titleLead: "Ваш внештатный",
+      titleAccent: "AI\u2011отдел.",
       subtitle: "Скоростные веб-платформы с голосовым управлением, надёжная API-автоматизация и практическое обучение команд для бизнеса на 10–150 человек — без найма штатного отдела за $250,000+/год.",
       slogan: "AI-POWERED WEB. SMART AUTOMATION. TEAM TRAINING.",
       ctaPrimary: "Записаться на бесплатный 20-мин аудит",
       ctaSecondary: "Попробовать AI Webmaster Studio",
       directLabel: "Напрямую основателям:",
-      noHype: "Без хайпа. Только системы, которые запускаются и работают."
+      noHype: "Без хайпа. Только системы, которые запускаются и работают.",
+      cardNames: "Артём и Максим",
+      cardRole: "Два брата · Системные инженеры",
+      cardNote: "«Вы общаетесь напрямую с инженерами, которые собирают вашу систему — без менеджеров по скриптам»."
+    },
+    marquee: {
+      s1: "Heavy-Duty и коммерческие автопарки",
+      s2: "Производство и машиностроение",
+      s3: "Строительство и полевые бригады",
+      s4: "Медицинские и стомат. клиники",
+      s5: "Оптовая торговля и склады",
+      s6: "QuickBooks · Xero · Fleetio · WhatsApp API"
     },
     proof: {
       yearsVal: "15+ лет",
@@ -453,6 +504,9 @@ window.VB_TRANSLATIONS = {
     problem: {
       tag: "СКРЫТАЯ УТЕЧКА МАРЖИ",
       title: "Хватит платить налог на «человека-скотча».",
+      titleLead: "Хватит платить налог на",
+      titleAccent: "«человека-скотча»",
+      titleTail: ".",
       lead: "Большинство компаний на 10–150 сотрудников уже платят $2,000–$6,000/мес за современные облачные программы, но теряют $50,000–$150,000 в год на том, что живые люди работают кабелем Ctrl+C / Ctrl+V между вкладками.",
       p1Title: "Задержка выставления счетов на 12–14 дней",
       p1Desc: "Водители и мастера кидают фото мятых чеков и голосовые в WhatsApp, а офис по пятницам вручную переносит цифры в QuickBooks и таблицы.",
@@ -487,6 +541,8 @@ window.VB_TRANSLATIONS = {
     services: {
       tag: "ЕДИНЫЙ ИНЖЕНЕРНЫЙ ПАРТНЁР",
       title: "Три ключевых направления. Ноль агентской воды.",
+      titleLead: "Три ключевых направления.",
+      titleAccent: "Ноль агентской воды.",
       lead: "Мы объединили нашу канадскую веб-разработку, практику API-автоматизации и собственный портал AI Webmaster Studio под единым брендом V Brothers AI Consulting.",
       p1Kicker: "AI-ВЕБ-ПЛАТФОРМЫ",
       p1Title: "Сайты и B2B-порталы с голосовым управлением",
@@ -516,6 +572,8 @@ window.VB_TRANSLATIONS = {
     webmaster: {
       tag: "СОБСТВЕННЫЙ ПРОДУКТ • ENTER.AISAASCOMPASS.COM",
       title: "Обновляйте живой сайт голосом за 45 секунд.",
+      titleLead: "Обновляйте живой сайт голосом за",
+      titleAccent: "45 секунд.",
       lead: "Каждый сайт, созданный V Brothers, подключается к вашему личному мобильному кабинету AI Webmaster Studio. Надиктуйте правку из машины или офиса — система обновит сайт автоматически, а откат в 1 клик всегда бесплатен.",
       portalBtn: "Открыть клиентский портал ↗",
       videoBtn: "Смотреть реальный видеогид (2:49)",
@@ -571,6 +629,8 @@ window.VB_TRANSLATIONS = {
     cases: {
       tag: "БОЕВЫЕ КЕЙСЫ С ЦИФРАМИ ROI",
       title: "Спроектировано из реального цеха, а не из презентаций.",
+      titleLead: "Спроектировано из реального цеха —",
+      titleAccent: "а не из презентаций.",
       lead: "Проверенные инженерные архитектуры для Heavy-Duty автосервисов, коммерческих автопарков, полевых бригад и сервисного бизнеса.",
       tab1: "01 · Heavy-Duty Voice-to-API",
       tab2: "02 · Автопарк на 50 траков",
@@ -613,6 +673,8 @@ window.VB_TRANSLATIONS = {
     arch: {
       tag: "ИНЖЕНЕРНЫЙ КОДЕКС V BROTHERS",
       title: "Код — для математики. ИИ — для хаоса. Люди — для решений.",
+      titleLead: "Код — для цифр. ИИ — для хаоса.",
+      titleAccent: "Люди — для решений.",
       lead: "ИИ — гениальный переводчик человеческого хаоса и ужасный бухгалтер. Наше жёсткое разделение на 3 слоя гарантирует точность денег, контроль бюджета на токены и полную управляемость.",
       l1Title: "Строгий детерминированный код (Python, SQL, типизированные API)",
       l1Desc: "Отвечает за деньги, налоги, суммы счетов, права доступа (RBAC), транзакции БД и лимиты бюджета. Языковая модель никогда не «угадывает» итоговую цифру в инвойсе.",
@@ -645,6 +707,14 @@ window.VB_TRANSLATIONS = {
     founders: {
       tag: "ДВА БРАТА В ИНЖЕНЕРИИ С 2010 ГОДА",
       title: "Два брата. 15+ лет боевых систем. Штаб-квартира в Калгари.",
+      titleLead: "Два брата. 15+ лет боевых систем.",
+      titleAccent: "Штаб-квартира в Калгари.",
+      tl1Title: "Основано вместе",
+      tl1Desc: "Инженеры компьютерных систем запускают коммерческую веб-практику — более 500 сданных бизнес-систем.",
+      tl2Title: "Облачное спасение за 48 часов",
+      tl2Desc: "Экстренная миграция серверов сотен клиентов за 48 часов до ракетного удара по дата-центру — 0 байт потерь.",
+      tl3Title: "V Brothers в Калгари, Альберта",
+      tl3Desc: "Объединяем 15+ лет веб-инженерии, опыт реального цеха Альберты и прикладной ИИ в ваш внештатный AI-отдел.",
       lead: "V Brothers AI Consulting основали родные братья Артём Варганич и Максим Варганич — инженеры компьютерных систем, создающие и поддерживающие коммерческие сайты и бизнес-системы с июля 2010 года.",
       artemRole: "Сооснователь и Senior Systems Architect",
       artemBio: "Более 3 лет живёт и строит бизнес в Калгари, перезапустив дело на североамериканском рынке с нуля. Соединяет практический опыт из реального цеха Heavy-Duty траков Альберты с облачной архитектурой, AI FinOps и живыми бизнес-воркшопами. Автор 40+ экспертных разборов в LinkedIn.",
@@ -672,6 +742,8 @@ window.VB_TRANSLATIONS = {
     training: {
       tag: "ОФЛАЙН-ВОРКШОПЫ В КАЛГАРИ И ОНЛАЙН",
       title: "Практическое AI-обучение команды с результатом на следующий день.",
+      titleLead: "Практическое AI-обучение с результатом",
+      titleAccent: "на следующий день.",
       lead: "Никаких общих лекций «что такое ChatGPT». Мы встаём у доски с вашими реальными таблицами, сметами, письмами и регламентами — и внедряем безопасные рабочие приёмы, которыми команда пользуется уже завтра утром.",
       f1Title: "AI-стратегия и правила безопасности для руководства",
       f1Desc: "Для владельцев и директоров: политика защиты коммерческих данных, дорожная карта ROI и чек-лист FinOps.",
@@ -686,6 +758,8 @@ window.VB_TRANSLATIONS = {
     insights: {
       tag: "ИНЖЕНЕРНЫЕ ЗАМЕТКИ БЕЗ ХАЙПА",
       title: "Разборы для владельцев и операционных директоров.",
+      titleLead: "Инженерные разборы для",
+      titleAccent: "владельцев и COO.",
       liBtn: "40+ разборов в LinkedIn ↗",
       ytBtn: "YouTube-канал ↗",
       readBtn: "Читать разбор →",
@@ -761,6 +835,8 @@ window.VB_TRANSLATIONS = {
     audit: {
       tag: "КАЛГАРИ • КАНАДА • США • ЕВРОПА",
       title: "Запишитесь на бесплатный 20-минутный аудит систем и ИИ.",
+      titleLead: "Запишитесь на бесплатный 20-минутный",
+      titleAccent: "аудит систем и ИИ.",
       lead: "Никаких презентаций на 40 слайдов и навязчивых продаж. Вы общаетесь напрямую с системным архитектором и уходите с тремя конкретными ответами — независимо от того, начнём ли мы работу:",
       d1: "Ваше узкое место #1, где бизнес теряет больше всего денег на ручной рутине",
       d2: "Честный вердикт: что решить чистым API-кодом, где нужен ИИ, а что лучше не трогать",
@@ -844,12 +920,25 @@ window.VB_TRANSLATIONS = {
     hero: {
       eyebrow: "КАЛГАРІ, АЛЬБЕРТА • КАНАДА, США, ЄВРОПА ТА АВСТРАЛІЯ",
       title: "Ваш позаштатний AI\u2011відділ.",
+      titleLead: "Ваш позаштатний",
+      titleAccent: "AI\u2011відділ.",
       subtitle: "Швидкісні вебплатформи з голосовим керуванням, надійна API-автоматизація та практичне навчання команд для бізнесу на 10–150 осіб — без найму штатного відділу за $250,000+/рік.",
       slogan: "AI-POWERED WEB. SMART AUTOMATION. TEAM TRAINING.",
       ctaPrimary: "Записатися на безкоштовний 20-хв аудит",
       ctaSecondary: "Спробувати AI Webmaster Studio",
       directLabel: "Напряму засновникам:",
-      noHype: "Без хайпу. Лише системи, які запускаються й працюють."
+      noHype: "Без хайпу. Лише системи, які запускаються й працюють.",
+      cardNames: "Артем і Максим",
+      cardRole: "Два брати · Системні інженери",
+      cardNote: "«Ви спілкуєтесь напряму з інженерами, які будують вашу систему — без менеджерів за скриптами»."
+    },
+    marquee: {
+      s1: "Heavy-Duty та комерційні автопарки",
+      s2: "Виробництво і машинобудування",
+      s3: "Будівництво та польові бригади",
+      s4: "Медичні й стомат. клініки",
+      s5: "Гуртова торгівля та склади",
+      s6: "QuickBooks · Xero · Fleetio · WhatsApp API"
     },
     proof: {
       yearsVal: "15+ років",
@@ -864,6 +953,9 @@ window.VB_TRANSLATIONS = {
     problem: {
       tag: "ПРИХОВАНИЙ ВИТІК МАРЖІ",
       title: "Досить платити податок на «людину-скотч».",
+      titleLead: "Досить платити податок на",
+      titleAccent: "«людину-скотч»",
+      titleTail: ".",
       lead: "Більшість компаній на 10–150 співробітників уже витрачають $2,000–$6,000/міс на сучасні хмарні програми, але втрачають $50,000–$150,000 щороку на тому, що живі фахівці працюють кабелем Ctrl+C / Ctrl+V між вкладками.",
       p1Title: "Затримка виставлення рахунків на 12–14 днів",
       p1Desc: "Водії та майстри надсилають фото зім’ятих чеків і голосові у WhatsApp, а офіс по п’ятницях вручну переносить цифри в QuickBooks та таблиці.",
@@ -898,6 +990,8 @@ window.VB_TRANSLATIONS = {
     services: {
       tag: "ЄДИНИЙ ІНЖЕНЕРНИЙ ПАРТНЕР",
       title: "Три ключові напрями. Нуль агентської води.",
+      titleLead: "Три ключові напрями.",
+      titleAccent: "Нуль агентської води.",
       lead: "Ми об’єднали нашу канадську веброзробку, практику API-автоматизації та власний портал AI Webmaster Studio під єдиним брендом V Brothers AI Consulting.",
       p1Kicker: "AI-ВЕБПЛАТФОРМИ",
       p1Title: "Сайти та B2B-портали з голосовим керуванням",
@@ -927,6 +1021,8 @@ window.VB_TRANSLATIONS = {
     webmaster: {
       tag: "ВЛАСНИЙ ПРОДУКТ • ENTER.AISAASCOMPASS.COM",
       title: "Оновлюйте живий сайт голосом за 45 секунд.",
+      titleLead: "Оновлюйте живий сайт голосом за",
+      titleAccent: "45 секунд.",
       lead: "Кожен сайт від V Brothers підключається до вашого захищеного мобільного кабінету AI Webmaster Studio. Надиктуйте правку з авто чи офісу — система оновить сайт автоматично, а відкат в 1 клік завжди безкоштовний.",
       portalBtn: "Відкрити клієнтський портал ↗",
       videoBtn: "Дивитися реальний відеогід (2:49)",
@@ -982,6 +1078,8 @@ window.VB_TRANSLATIONS = {
     cases: {
       tag: "БОЙОВІ КЕЙСИ З ЦИФРАМИ ROI",
       title: "Спроєктовано з реального цеху, а не з презентацій.",
+      titleLead: "Спроєктовано з реального цеху —",
+      titleAccent: "а не з презентацій.",
       lead: "Перевірені інженерні архітектури для Heavy-Duty автосервісів, комерційних автопарків, польових бригад і сервісного бізнесу.",
       tab1: "01 · Heavy-Duty Voice-to-API",
       tab2: "02 · Автопарк на 50 вантажівок",
@@ -1024,6 +1122,8 @@ window.VB_TRANSLATIONS = {
     arch: {
       tag: "ІНЖЕНЕРНИЙ КОДЕКС V BROTHERS",
       title: "Код — для математики. ШІ — для хаосу. Люди — для рішень.",
+      titleLead: "Код — для цифр. ШІ — для хаосу.",
+      titleAccent: "Люди — для рішень.",
       lead: "ШІ — геніальний перекладач людського хаосу й жахливий бухгалтер. Наш суворий поділ на 3 шари гарантує точність грошей, контроль бюджету на токени та повну керованість.",
       l1Title: "Суворий детермінований код (Python, SQL, типізовані API)",
       l1Desc: "Відповідає за гроші, податки, суми рахунків, права доступу (RBAC), транзакції БД та ліміти бюджету. Мовна модель ніколи не «вгадує» підсумкову суму в інвойсі.",
@@ -1056,6 +1156,14 @@ window.VB_TRANSLATIONS = {
     founders: {
       tag: "ДВА БРАТИ В ІНЖЕНЕРІЇ З 2010 РОКУ",
       title: "Два брати. 15+ років бойових систем. Штаб-квартира в Калгарі.",
+      titleLead: "Два брати. 15+ років бойових систем.",
+      titleAccent: "Штаб-квартира в Калгарі.",
+      tl1Title: "Засновано разом",
+      tl1Desc: "Інженери комп’ютерних систем запускають комерційну вебпрактику — понад 500 зданих бізнес-систем.",
+      tl2Title: "Хмарний порятунок за 48 годин",
+      tl2Desc: "Екстрена міграція серверів сотень клієнтів за 48 годин до ракетного удару по дата-центру — 0 байтів втрат.",
+      tl3Title: "V Brothers у Калгарі, Альберта",
+      tl3Desc: "Поєднуємо 15+ років вебінженерії, досвід реального цеху Альберти та прикладний ШІ у ваш позаштатний AI-відділ.",
       lead: "V Brothers AI Consulting заснували рідні брати Артем Варганич і Максим Варганич — інженери комп’ютерних систем, які створюють і підтримують комерційні сайти та бізнес-системи з липня 2010 року.",
       artemRole: "Співзасновник і Senior Systems Architect",
       artemBio: "Понад 3 роки живе й розвиває бізнес у Калгарі, перезапустивши справу на північноамериканському ринку з нуля. Поєднує практичний досвід із реального цеху Heavy-Duty вантажівок Альберти з хмарною архітектурою, AI FinOps та живими бізнес-воркшопами. Автор 40+ експертних розборів у LinkedIn.",
@@ -1083,6 +1191,8 @@ window.VB_TRANSLATIONS = {
     training: {
       tag: "ОФЛАЙН-ВОРКШОПИ В КАЛГАРІ ТА ОНЛАЙН",
       title: "Практичне AI-навчання команди з результатом уже наступного дня.",
+      titleLead: "Практичне AI-навчання з результатом",
+      titleAccent: "уже наступного дня.",
       lead: "Жодних загальних лекцій «що таке ChatGPT». Ми працюємо біля дошки з вашими реальними таблицями, кошторисами, листами та регламентами — і впроваджуємо безпечні робочі прийоми, якими команда користується вже завтра вранці.",
       f1Title: "AI-стратегія та правила безпеки для керівництва",
       f1Desc: "Для власників і директорів: політика захисту комерційних даних, дорожня карта ROI та чек-лист FinOps.",
@@ -1097,6 +1207,8 @@ window.VB_TRANSLATIONS = {
     insights: {
       tag: "ІНЖЕНЕРНІ НОТАТКИ БЕЗ ХАЙПУ",
       title: "Розбори для власників та операційних директорів.",
+      titleLead: "Інженерні розбори для",
+      titleAccent: "власників та COO.",
       liBtn: "40+ розборів у LinkedIn ↗",
       ytBtn: "YouTube-канал ↗",
       readBtn: "Читати розбір →",
@@ -1172,6 +1284,8 @@ window.VB_TRANSLATIONS = {
     audit: {
       tag: "КАЛГАРІ • КАНАДА • США • ЄВРОПА",
       title: "Запишіться на безкоштовний 20-хвилинний аудит систем і ШІ.",
+      titleLead: "Запишіться на безкоштовний 20-хвилинний",
+      titleAccent: "аудит систем і ШІ.",
       lead: "Жодних презентацій на 40 слайдів і нав’язливих продажів. Ви спілкуєтеся напряму із системним архітектором і отримуєте три конкретні відповіді — незалежно від того, чи почнемо ми співпрацю:",
       d1: "Ваше вузьке місце #1, де бізнес втрачає найбільше грошей на ручній рутині",
       d2: "Чесний вердикт: що вирішити чистим API-кодом, де потрібен ШІ, а що краще не чіпати",
