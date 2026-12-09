@@ -11,13 +11,26 @@
     PHONE_RAW: "+14839250568",
     WHATSAPP_NUM: "14839250568",
     TELEGRAM_URL: "https://t.me/+380963340093",
-    YOUTUBE_GUIDE_ID: "5igt9aWc4Gk",
+    YOUTUBE_VIDEOS: {
+      visibility: {
+        en: { id: "c82FebrWPd4", dur: "2:28", poster: "assets/images/vid-visibility-en.jpg" },
+        ru: { id: "CYQaTArPmio", dur: "2:35", poster: "assets/images/vid-visibility-ru.jpg" },
+        uk: { id: "DwnpcXrLmvI", dur: "2:45", poster: "assets/images/vid-visibility-uk.jpg" }
+      },
+      webmaster: {
+        en: { id: "htJidmyCTvQ", dur: "2:34", poster: "assets/images/vid-webmaster-en.jpg" },
+        ru: { id: "5igt9aWc4Gk", dur: "2:50", poster: "assets/images/vid-webmaster-ru.jpg" },
+        uk: { id: "xXLnN8eKCYM", dur: "2:57", poster: "assets/images/vid-webmaster-uk.jpg" }
+      }
+    },
     // Optional: plug in a Cloudflare Worker / Formspree / V Brothers webhook URL when deploying
     FORM_WEBHOOK_URL: ""
   };
 
   const T = window.VB_TRANSLATIONS || {};
   let currentLang = "en";
+  let activeVideoKey = "visibility";
+  let cinemaPlaying = false;
 
   // Simulator state
   const simState = {
@@ -110,6 +123,7 @@
     // Re-render dynamic modules in active language
     updateRoiCalculator();
     renderSimPreview(false);
+    updateVideoShowcase(false);
   }
 
   /* ---------- Sticky Header & Mobile Drawer ---------- */
@@ -426,7 +440,8 @@
     if (vidBtn) {
       vidBtn.addEventListener("click", () => {
         const ytFrame = document.getElementById("ytGuideFrame");
-        ytFrame.src = `https://www.youtube.com/embed/${CONFIG.YOUTUBE_GUIDE_ID}?rel=0`;
+        const vObj = CONFIG.YOUTUBE_VIDEOS.webmaster[currentLang] || CONFIG.YOUTUBE_VIDEOS.webmaster.en;
+        ytFrame.src = `https://www.youtube.com/embed/${vObj.id}?autoplay=1&rel=0&modestbranding=1`;
         document.getElementById("videoModal").removeAttribute("hidden");
         document.body.style.overflow = "hidden";
       });
@@ -620,6 +635,81 @@
     }
   }
 
+  /* ---------- Official YouTube Video Briefings Showcase (EN / RU / UK) ---------- */
+  function getVideoMeta(key) {
+    const group = CONFIG.YOUTUBE_VIDEOS[key] || CONFIG.YOUTUBE_VIDEOS.visibility;
+    return group[currentLang] || group.en;
+  }
+
+  function updateVideoShowcase(startPlayback) {
+    const posterBtn = document.getElementById("cinemaPosterBtn");
+    const posterImg = document.getElementById("cinemaPosterImg");
+    const iframe = document.getElementById("cinemaIframe");
+    if (!posterBtn || !posterImg || !iframe) return;
+
+    const vis = getVideoMeta("visibility");
+    const web = getVideoMeta("webmaster");
+    const cur = getVideoMeta(activeVideoKey);
+
+    const durVis = document.getElementById("vidDurVisibility");
+    const durWeb = document.getElementById("vidDurWebmaster");
+    if (durVis) durVis.textContent = vis.dur;
+    if (durWeb) durWeb.textContent = web.dur;
+
+    posterImg.src = cur.poster;
+    const playMeta = document.getElementById("cinemaPlayMeta");
+    if (playMeta) playMeta.textContent = `${currentLang.toUpperCase()} · ${cur.dur} · YouTube`;
+
+    const stageTitle = document.getElementById("cinemaStageTitle");
+    if (stageTitle) {
+      stageTitle.textContent = activeVideoKey === "visibility" ? tr("videos.v1Short") : tr("videos.v2Short");
+    }
+
+    const extLink = document.getElementById("cinemaWatchExt");
+    if (extLink) extLink.href = `https://www.youtube.com/watch?v=${cur.id}`;
+
+    document.querySelectorAll(".briefing-card").forEach((card) => {
+      const isAct = card.dataset.videoKey === activeVideoKey;
+      card.classList.toggle("active", isAct);
+      card.setAttribute("aria-selected", String(isAct));
+    });
+
+    if (startPlayback) {
+      cinemaPlaying = true;
+      posterBtn.setAttribute("hidden", "");
+      iframe.removeAttribute("hidden");
+      iframe.src = `https://www.youtube.com/embed/${cur.id}?autoplay=1&rel=0&modestbranding=1`;
+    } else if (cinemaPlaying) {
+      iframe.src = `https://www.youtube.com/embed/${cur.id}?rel=0&modestbranding=1`;
+    } else {
+      iframe.setAttribute("hidden", "");
+      iframe.src = "";
+      posterBtn.removeAttribute("hidden");
+    }
+  }
+
+  function initVideoShowcase() {
+    const posterBtn = document.getElementById("cinemaPosterBtn");
+    if (posterBtn) {
+      posterBtn.addEventListener("click", () => updateVideoShowcase(true));
+    }
+
+    document.querySelectorAll(".briefing-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        const key = card.dataset.videoKey;
+        const already = key === activeVideoKey;
+        activeVideoKey = key;
+        if (already && !cinemaPlaying) {
+          updateVideoShowcase(true);
+        } else if (cinemaPlaying) {
+          updateVideoShowcase(true);
+        } else {
+          updateVideoShowcase(false);
+        }
+      });
+    });
+  }
+
   /* ---------- Bootstrap ---------- */
   document.addEventListener("DOMContentLoaded", () => {
     const yearEl = document.getElementById("footerYear");
@@ -632,6 +722,7 @@
     initHeader();
     initEditorialMotion();
     initRoiCalculator();
+    initVideoShowcase();
     initSimulator();
     initCaseTabs();
     initModals();

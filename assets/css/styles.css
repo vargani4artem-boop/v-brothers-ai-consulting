@@ -2074,3 +2074,695 @@ button { font: inherit; cursor: pointer; }
   .roi-card { padding: 26px 22px; }
   .direct-link-card { flex-direction: column; align-items: flex-start; gap: 3px; }
 }
+
+/* ==========================================================================
+   V3 LUXURY ARCHITECTURAL EDITORIAL POLISH + YOUTUBE CINEMA SCREENING ROOM
+   Aligned 1:1 with the approved V Brothers Business Card & Brand Guidelines
+   ========================================================================== */
+
+:root {
+  --navy-950: #051628;
+  --navy-900: #082948;
+  --paper: #F5F2EA;
+  --paper-deep: #EAE5D9;
+  --gold-foil: linear-gradient(135deg, #EAD0A4 0%, #D9AD6F 52%, #C3924E 100%);
+  --gold-foil-hover: linear-gradient(135deg, #F2DCBA 0%, #E3BA7F 52%, #CF9E5A 100%);
+  --gold-line: rgba(226, 184, 128, 0.30);
+  --shadow-luxury: 0 28px 72px rgba(5, 22, 40, 0.14), 0 4px 16px rgba(5, 22, 40, 0.06);
+}
+
+/* --- 1. Edge-to-Edge Bespoke Architectural Header & Signature Gold V✓ --- */
+.site-header {
+  padding: 0;
+  background: rgba(5, 22, 40, 0.56);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border-bottom: 1px solid rgba(226, 184, 128, 0.20);
+  pointer-events: auto;
+  transition: background 0.35s var(--ease-out), border-color 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+
+.site-header.scrolled {
+  padding-top: 0;
+  background: rgba(5, 22, 40, 0.94);
+  border-bottom-color: rgba(226, 184, 128, 0.32);
+  box-shadow: 0 18px 46px rgba(3, 14, 26, 0.38);
+}
+
+.header-shell,
+.site-header.scrolled .header-shell {
+  max-width: 1240px;
+  height: 76px;
+  padding: 0 28px;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.brand-mark-wrap {
+  width: 34px;
+  height: 34px;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  color: var(--gold);
+}
+
+.brand-v-svg {
+  width: 30px;
+  height: 30px;
+}
+
+.brand-name {
+  font-size: 19px;
+  letter-spacing: -0.015em;
+}
+
+.brand-sub {
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(246, 244, 238, 0.68);
+}
+
+.main-nav {
+  gap: 28px;
+}
+
+.main-nav a {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgba(246, 244, 238, 0.84);
+}
+
+.lang-switcher {
+  border-radius: 4px;
+  padding: 2px;
+  background: rgba(246, 244, 238, 0.06);
+  border: 1px solid rgba(226, 184, 128, 0.24);
+}
+
+.lang-btn {
+  border-radius: 3px;
+  padding: 5px 10px;
+  letter-spacing: 0.06em;
+}
+
+.lang-btn.active {
+  background: var(--gold);
+  color: var(--navy-950);
+}
+
+.mobile-menu-btn {
+  border-radius: 4px;
+  border-color: rgba(226, 184, 128, 0.32);
+}
+
+.mobile-drawer {
+  margin: 0;
+  max-width: none;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  border-top: 1px solid rgba(226, 184, 128, 0.16);
+}
+
+/* --- 2. Sharp Architectural Luxury Buttons & Surface Restraint --- */
+.btn {
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+  font-size: 14.5px;
+  padding: 13px 26px;
+}
+
+.btn-sm {
+  font-size: 12.5px;
+  padding: 9px 18px;
+  letter-spacing: 0.03em;
+}
+
+.btn-lg {
+  font-size: 15px;
+  padding: 16px 30px;
+}
+
+.btn-gold {
+  background: var(--gold-foil);
+  color: var(--navy-950);
+  border-color: rgba(255, 244, 224, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 12px 30px rgba(5, 22, 40, 0.28);
+}
+
+.btn-gold:hover {
+  background: var(--gold-foil-hover);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 16px 38px rgba(5, 22, 40, 0.38);
+}
+
+.btn-primary {
+  background: var(--navy-900);
+  border-color: rgba(226, 184, 128, 0.22);
+  box-shadow: 0 10px 26px rgba(5, 22, 40, 0.20);
+}
+
+.btn-ghost-light {
+  background: rgba(5, 22, 40, 0.46);
+  border: 1px solid rgba(226, 184, 128, 0.42);
+  color: var(--paper);
+}
+
+.btn-ghost-light:hover {
+  background: rgba(226, 184, 128, 0.14);
+  border-color: var(--gold);
+}
+
+.btn-outline {
+  border-color: rgba(8, 41, 72, 0.26);
+}
+
+/* Refine corner geometry across cards for sharp luxury editorial poise */
+.section {
+  padding: 112px 0;
+}
+
+.bento-card,
+.case-stage,
+.founder-card,
+.insight-card,
+.roi-card,
+.audit-form-card,
+.story-callout,
+.video-card,
+.compare-wrap,
+.modal-dialog {
+  border-radius: 10px;
+}
+
+.bento-card {
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out), border-color 0.35s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-luxury);
+}
+
+.bento-light,
+.bento-warm {
+  border-top: 2px solid var(--navy-900);
+}
+
+.bento-wide {
+  border-top: 2px solid var(--gold);
+}
+
+.case-tab,
+.choice-chip,
+.mono-badge,
+.stack-badges span,
+.contact-pill {
+  border-radius: 4px;
+}
+
+/* --- 3. Luxury Hero Composition, Editorial Gold-Rule Eyebrow & Proof Strip --- */
+.hero {
+  min-height: min(94vh, 880px);
+}
+
+.hero-scrim {
+  background:
+    linear-gradient(102deg, rgba(5, 20, 36, 0.93) 0%, rgba(8, 36, 64, 0.78) 44%, rgba(8, 41, 72, 0.26) 72%, rgba(226, 184, 128, 0.08) 100%),
+    linear-gradient(180deg, rgba(5, 20, 36, 0.48) 0%, rgba(5, 20, 36, 0.04) 40%, rgba(5, 20, 36, 0.90) 100%);
+}
+
+.hero-content {
+  padding-top: 62px;
+  padding-bottom: 40px;
+}
+
+.hero-copy {
+  max-width: 720px;
+}
+
+.eyebrow.eyebrow-light {
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  padding: 0;
+  border-radius: 0;
+  color: var(--gold);
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.eyebrow.eyebrow-light .eyebrow-dot {
+  width: 30px;
+  height: 1.5px;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--gold);
+}
+
+.hero-title {
+  font-size: clamp(38px, 4.8vw, 66px);
+  line-height: 1.04;
+  letter-spacing: -0.028em;
+  margin-bottom: 20px;
+}
+
+.hero-title .serif-accent {
+  display: block;
+  margin-top: 2px;
+}
+
+.hero-subtitle {
+  font-size: 17.5px;
+  line-height: 1.62;
+  color: rgba(246, 244, 238, 0.86);
+  margin-bottom: 16px;
+}
+
+.hero-slogan {
+  letter-spacing: 0.16em;
+  color: rgba(226, 184, 128, 0.92);
+  padding-left: 14px;
+  border-left: 2px solid var(--gold);
+  margin-bottom: 26px;
+}
+
+.hero-ctas {
+  margin-bottom: 22px;
+}
+
+.hero-presence-card {
+  border-radius: 6px;
+  background: rgba(5, 20, 36, 0.76);
+  border: 1px solid rgba(226, 184, 128, 0.22);
+  border-top: 2px solid var(--gold);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 28px 64px rgba(3, 12, 24, 0.46);
+  padding: 22px 24px;
+}
+
+.proof-strip {
+  background: rgba(5, 20, 36, 0.92);
+  border-top: 1px solid rgba(226, 184, 128, 0.24);
+  backdrop-filter: blur(12px);
+}
+
+.proof-grid {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.proof-val {
+  font-size: 28px;
+  letter-spacing: -0.02em;
+  color: var(--gold);
+}
+
+.proof-item {
+  border-right: 1px solid rgba(226, 184, 128, 0.16);
+}
+
+.sector-marquee {
+  background: #041220;
+  border-top: 1px solid rgba(226, 184, 128, 0.14);
+  border-bottom: 1px solid rgba(226, 184, 128, 0.14);
+}
+
+/* --- 4. Official YouTube Briefings Cinema Section (#videos) --- */
+.section-cinema {
+  background-color: var(--navy-950);
+  color: var(--paper);
+  border-top: 1px solid rgba(226, 184, 128, 0.22);
+  border-bottom: 1px solid rgba(226, 184, 128, 0.22);
+  overflow: hidden;
+}
+
+.cinema-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 400px;
+  gap: 64px;
+  align-items: center;
+}
+
+.cinema-editorial .section-lead {
+  max-width: 620px;
+  margin-bottom: 34px;
+}
+
+.briefing-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.briefing-card {
+  width: 100%;
+  text-align: left;
+  background: rgba(246, 244, 238, 0.035);
+  border: 1px solid rgba(246, 244, 238, 0.12);
+  border-left: 3px solid rgba(246, 244, 238, 0.18);
+  border-radius: 6px;
+  padding: 22px 24px;
+  color: var(--paper);
+  transition: all 0.28s var(--ease-out);
+}
+
+.briefing-card:hover {
+  background: rgba(246, 244, 238, 0.065);
+  border-color: rgba(226, 184, 128, 0.34);
+  transform: translateX(4px);
+}
+
+.briefing-card.active {
+  background: linear-gradient(135deg, rgba(226, 184, 128, 0.11) 0%, rgba(16, 48, 82, 0.48) 100%);
+  border-color: rgba(226, 184, 128, 0.42);
+  border-left: 3px solid var(--gold);
+  box-shadow: 0 20px 44px rgba(2, 10, 20, 0.36);
+}
+
+.briefing-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.briefing-index {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.briefing-pill {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(246, 244, 238, 0.72);
+  background: rgba(246, 244, 238, 0.07);
+  padding: 3px 9px;
+  border-radius: 3px;
+}
+
+.briefing-card.active .briefing-pill {
+  background: rgba(226, 184, 128, 0.18);
+  color: var(--gold);
+}
+
+.briefing-dur {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.briefing-card h3 {
+  font-family: var(--font-display);
+  font-size: 18.5px;
+  font-weight: 700;
+  line-height: 1.32;
+  color: var(--paper);
+  margin: 0 0 8px;
+}
+
+.briefing-card p {
+  font-size: 14px;
+  line-height: 1.56;
+  color: rgba(246, 244, 238, 0.72);
+  margin: 0 0 14px;
+}
+
+.briefing-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.briefing-chapters span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: rgba(246, 244, 238, 0.76);
+  background: rgba(5, 22, 40, 0.55);
+  border: 1px solid rgba(246, 244, 238, 0.12);
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.cinema-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.cinema-sync-note {
+  margin: 14px 0 0;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: rgba(246, 244, 238, 0.54);
+  letter-spacing: 0.03em;
+}
+
+/* Bespoke 9:16 Brushed-Titanium & Gold Vertical Cinema Stage */
+.cinema-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cinema-halo {
+  position: absolute;
+  width: 390px;
+  height: 520px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -52%);
+  background: radial-gradient(circle, rgba(226, 184, 128, 0.22) 0%, rgba(22, 54, 86, 0.28) 46%, transparent 72%);
+  filter: blur(36px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cinema-bezel {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 356px;
+  padding: 10px;
+  border-radius: 26px;
+  background: linear-gradient(155deg, rgba(226, 184, 128, 0.42) 0%, rgba(44, 78, 112, 0.45) 45%, rgba(226, 184, 128, 0.25) 100%);
+  box-shadow: 0 34px 80px rgba(2, 10, 20, 0.65), 0 0 0 1px rgba(246, 244, 238, 0.08);
+}
+
+.cinema-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #04111E;
+}
+
+.cinema-poster-btn {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #04111E;
+  display: block;
+  overflow: hidden;
+}
+
+.cinema-poster-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-out);
+}
+
+.cinema-poster-btn:hover img {
+  transform: scale(1.03);
+}
+
+.cinema-poster-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(5, 22, 40, 0.24) 0%, rgba(5, 22, 40, 0.54) 100%);
+  transition: background 0.3s ease;
+}
+
+.cinema-poster-btn:hover .cinema-poster-scrim {
+  background: radial-gradient(circle at 50% 50%, rgba(5, 22, 40, 0.14) 0%, rgba(5, 22, 40, 0.42) 100%);
+}
+
+.cinema-play-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px;
+}
+
+.cinema-play-btn {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: var(--gold-foil);
+  color: var(--navy-950);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 4px;
+  box-shadow: 0 0 0 10px rgba(226, 184, 128, 0.20), 0 18px 40px rgba(3, 12, 24, 0.55);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.cinema-poster-btn:hover .cinema-play-btn {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 16px rgba(226, 184, 128, 0.28), 0 22px 48px rgba(3, 12, 24, 0.65);
+}
+
+.cinema-play-label {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--paper);
+  background: rgba(5, 22, 40, 0.78);
+  border: 1px solid rgba(226, 184, 128, 0.42);
+  padding: 7px 16px;
+  border-radius: 4px;
+  backdrop-filter: blur(8px);
+}
+
+.cinema-play-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  background: rgba(5, 22, 40, 0.72);
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+
+.cinema-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #000;
+}
+
+.cinema-stage-foot {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 356px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(226, 184, 128, 0.20);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cinema-stage-lang {
+  font-size: 12.5px;
+  color: rgba(246, 244, 238, 0.68);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cinema-ext-link {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--gold);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cinema-ext-link:hover {
+  text-decoration: underline;
+}
+
+/* --- 5. Warm-Paper AI Webmaster Section Styling --- */
+.webmaster-paper .sim-stage {
+  box-shadow: var(--shadow-luxury);
+}
+
+.webmaster-paper .rule-pill {
+  background: var(--white);
+  border: 1px solid rgba(8, 41, 72, 0.12);
+  border-top: 2px solid var(--navy-900);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.webmaster-paper .rule-pill strong {
+  color: var(--navy-900);
+}
+
+.webmaster-paper .rule-pill span:not(.rule-num) {
+  color: var(--ink-muted);
+}
+
+.webmaster-paper .rule-num {
+  background: var(--navy-900);
+  color: var(--gold);
+  border-color: rgba(226, 184, 128, 0.4);
+  border-radius: 6px;
+}
+
+/* --- Responsive Cinema & Luxury Header --- */
+@media (max-width: 1080px) {
+  .cinema-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .cinema-bezel,
+  .cinema-stage-foot {
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header { padding: 0; }
+  .header-shell,
+  .site-header.scrolled .header-shell {
+    height: 64px;
+    padding: 0 18px;
+  }
+  .section { padding: 76px 0; }
+  .hero { min-height: auto; }
+  .hero-content { padding-top: 42px; padding-bottom: 36px; }
+  .proof-item { border-right: 0; padding-right: 0; }
+  .briefing-card { padding: 18px; }
+  .cinema-bezel,
+  .cinema-stage-foot {
+    max-width: 310px;
+  }
+}
+
